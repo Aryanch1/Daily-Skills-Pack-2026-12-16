@@ -75,3 +75,5 @@ Fifty new skills in five themed groups of ten, built around December 2026 trends
 MIT License. See LICENSE.txt.
 
 Copyright (c) 2026 Aryanmouli Cherupalli
+
+A Claude skill by Aryanmouli Cherupalli.
